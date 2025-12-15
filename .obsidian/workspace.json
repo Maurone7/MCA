@@ -1,0 +1,214 @@
+{
+  "main": {
+    "id": "551b1c0d032e70c9",
+    "type": "split",
+    "children": [
+      {
+        "id": "a82825e58bee15d2",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "b80d2d6109bda940",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "HW1/Ex1.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Ex1"
+            }
+          }
+        ]
+      },
+      {
+        "id": "13bc50f1376127cd",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "20c8ab7445f659df",
+            "type": "leaf",
+            "state": {
+              "type": "pdf",
+              "state": {
+                "file": "HW1/MCA25_ Lecture 5.pdf",
+                "page": 4,
+                "left": -37,
+                "top": 21,
+                "zoom": 0.4019607843137255
+              },
+              "icon": "lucide-file-text",
+              "title": "MCA25_ Lecture 5"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "a29dc30179d0f265",
+    "type": "split",
+    "children": [
+      {
+        "id": "3f5d33656b48bf47",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "e3e75801f452a0c8",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "2c4d0698cea8d637",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "608109f74698cb8c",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 243.5
+  },
+  "right": {
+    "id": "16e33ce7224240d6",
+    "type": "split",
+    "children": [
+      {
+        "id": "6ee023e87e793971",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "08d0c6806db48998",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "HW1/MCA25-HW-1.pdf",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for MCA25-HW-1"
+            }
+          },
+          {
+            "id": "8b0951e18c193d7c",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "HW1/MCA25-HW-1.pdf",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from MCA25-HW-1"
+            }
+          },
+          {
+            "id": "6d3a4f220d87d30a",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "ca1bebce6c1be811",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "HW1/MCA25-HW-1.pdf",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of MCA25-HW-1"
+            }
+          }
+        ],
+        "currentTab": 3
+      }
+    ],
+    "direction": "horizontal",
+    "width": 200,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false,
+      "pdf-plus:PDF++: Toggle auto-copy": false,
+      "pdf-plus:PDF++: Toggle auto-focus": false,
+      "pdf-plus:PDF++: Toggle auto-paste": false
+    }
+  },
+  "active": "b80d2d6109bda940",
+  "lastOpenFiles": [
+    "HW1/MCA25_ Lecture 5.pdf",
+    "HW1/MCA25_ Lecture 4.pdf",
+    "HW1/MCA25_ Lecture 3.pdf",
+    "HW1/MCA25_ Lecture 2.pdf",
+    "HW1/Handout 3.pdf",
+    "HW1/Handout 4.pdf",
+    "HW1/MCA25-HW-1.pdf",
+    "HW1/Ex1.md",
+    "HW1/Handout 2.pdf",
+    "HW1/Handout-Regularization.pdf",
+    "HW1/Handout 1.pdf",
+    "Ex1.pdf.sb-06d83816-Bkugob",
+    "HW1/image.png"
+  ]
+}
